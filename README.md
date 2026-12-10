@@ -82,14 +82,7 @@ I'm a Computer Science undergraduate specializing in Artificial Intelligence, pa
   <img src="https://img.shields.io/badge/UI%2FUX_Fundamentals-EC4899?style=for-the-badge"/>
 </p>
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=prateek9389&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=FF7B72&currStreakLabel=58A6FF"
-    alt="GitHub Streak Stats"
-  />
-</p>
 
 ### 📫 Connect With Me
 
